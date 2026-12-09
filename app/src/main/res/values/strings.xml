@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">أذان</string>
+    <string name="next">الصلاة القادمة</string>
+    <string name="remaining">متبقي</string>
+    <string name="city">المدينة</string>
+    <string name="muezzin">المؤذن</string>
+    <string name="tz">المنطقة الزمنية (توقيت صيفي: غير مفعّل)</string>
+    <string name="lang">English</string>
+    <string name="test">تجربة الأذان</string>
+    <string name="stop">إيقاف الأذان</string>
+    <string name="fajr">الفجر</string>
+    <string name="sunrise">الشروق</string>
+    <string name="dhuhr">الظهر</string>
+    <string name="asr">العصر</string>
+    <string name="maghrib">المغرب</string>
+    <string name="isha">العشاء</string>
+    <string name="madhhab">المذهب (وقت العصر)</string>
+    <string name="maliki">المالكي / الشافعي / الحنبلي (ظل المثل)</string>
+    <string name="hanafi">الحنفي (ظل المثلين)</string>
+    <string name="method">طريقة الحساب</string>
+    <string name="habous">وزارة الأوقاف والشؤون الإسلامية – المغرب (الفجر 19° ، العشاء 17°)</string>
+</resources>
